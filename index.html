@@ -23,6 +23,19 @@
       <h1 data-i18n="welcomeTitle">Un mot peut changer ta journée.</h1>
       <p data-i18n="welcomeText">Lis, partage et inspire quelqu'un aujourd'hui.</p>
     </section>
+    <section class="auth-card" id="account">
+      <div class="auth-heading"><div><p class="eyebrow">TON ESPACE PERSONNEL</p><h2 id="accountTitle">Rejoins la communauté</h2></div><span id="accountStatus" class="online-dot">Non connecté</span></div>
+      <div id="authControls">
+        <div class="auth-fields">
+          <input id="authNickname" maxlength="24" placeholder="Ton pseudo (pour créer un compte)" aria-label="Ton pseudo">
+          <input id="authEmail" type="email" autocomplete="email" placeholder="Adresse e-mail" aria-label="Adresse e-mail" required>
+          <input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="Mot de passe (6 caractères minimum)" aria-label="Mot de passe" required>
+        </div>
+        <div class="auth-actions"><button id="signUpBtn" class="primary-btn" type="button">Créer un compte</button><button id="signInBtn" class="secondary-btn" type="button">Se connecter</button></div>
+      </div>
+      <div id="signedControls" hidden><p id="signedAs"></p><button id="signOutBtn" class="secondary-btn" type="button">Se déconnecter</button></div>
+      <p id="authMessage" class="fine-print">Crée un compte gratuit pour publier, aimer et commenter. Tu peux lire sans compte.</p>
+    </section>
     <section class="daily-card">
       <div class="card-top"><span class="pill">✦ <span data-i18n="dailyLabel">PENSÉE DU JOUR</span></span><span id="todayDate" class="date"></span></div>
       <blockquote id="dailyQuote"></blockquote>
@@ -59,6 +72,7 @@
     <a class="nav-item" href="#publish"><span>☆</span><small data-i18n="navSaved">Favoris</small></a>
   </nav>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js" defer></script>
 </body>
 </html>
