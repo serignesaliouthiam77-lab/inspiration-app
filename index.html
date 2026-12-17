@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101d3b">
+  <meta name="description" content="INSPIRATION — partage et découvre des pensées positives en wolof, français et anglais.">
+  <title>INSPIRATION</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="INSPIRATION accueil"><span class="brand-mark">✦</span><span>INSPIRATION</span></a>
+    <select id="appLanguage" class="language-select" aria-label="Langue de l'application">
+      <option value="fr">🇫🇷 Français</option><option value="wo">🇸🇳 Wolof</option><option value="en">🇬🇧 English</option>
+    </select>
+  </header>
+  <main class="page">
+    <section class="welcome">
+      <p class="eyebrow" data-i18n="welcomeEyebrow">TON RENDEZ-VOUS POSITIF</p>
+      <h1 data-i18n="welcomeTitle">Un mot peut changer ta journée.</h1>
+      <p data-i18n="welcomeText">Lis, partage et inspire quelqu'un aujourd'hui.</p>
+    </section>
+    <section class="daily-card">
+      <div class="card-top"><span class="pill">✦ <span data-i18n="dailyLabel">PENSÉE DU JOUR</span></span><span id="todayDate" class="date"></span></div>
+      <blockquote id="dailyQuote"></blockquote>
+      <p id="dailyAuthor" class="quote-author"></p>
+      <div class="action-row">
+        <button id="dailyLike" class="action-btn">♡ <span data-i18n="like">J'aime</span></button>
+        <button id="dailyCopy" class="action-btn">▢ <span data-i18n="copy">Copier</span></button>
+        <button id="dailyShare" class="action-btn">↗ <span data-i18n="share">Partager</span></button>
+      </div>
+    </section>
+    <section class="section-heading"><div><p class="eyebrow" data-i18n="communityEyebrow">ENSEMBLE, ON AVANCE</p><h2 data-i18n="communityTitle">La communauté</h2></div><span class="online-dot" data-i18n="demoLabel">Mode aperçu</span></section>
+    <section id="feed" class="feed" aria-live="polite"></section>
+    <section class="compose-card" id="publish">
+      <p class="eyebrow" data-i18n="shareThought">FAIS CIRCULER LE POSITIF</p>
+      <h2 data-i18n="publishTitle">Partage ta motivation</h2>
+      <label for="newQuote" data-i18n="quoteLabel">Ta phrase</label>
+      <textarea id="newQuote" maxlength="280" placeholder="Écris une phrase qui peut inspirer quelqu'un..." data-i18n-placeholder="quotePlaceholder"></textarea>
+      <div class="form-row">
+        <div class="field"><label for="quoteLanguage" data-i18n="languageLabel">Langue de la phrase</label><select id="quoteLanguage"><option value="fr">🇫🇷 Français</option><option value="wo">🇸🇳 Wolof</option><option value="en">🇬🇧 English</option></select></div>
+        <div class="field"><label for="nickname" data-i18n="nicknameLabel">Ton pseudo</label><input id="nickname" maxlength="24" placeholder="Ex. Étoile221"></div>
+      </div>
+      <button id="publishBtn" class="primary-btn" data-i18n="publishButton">Publier ma phrase ↗</button>
+      <p class="fine-print" data-i18n="localNotice">Aperçu : tes publications sont enregistrées sur cet appareil uniquement.</p>
+    </section>
+    <section class="notification-card">
+      <div class="notification-icon">🔔</div><div class="notification-copy"><h3 data-i18n="notifyTitle">Ta dose quotidienne</h3><p data-i18n="notifyText">Autorise les notifications pour recevoir un rappel quand tu ouvres l'application.</p></div>
+      <button id="notifyBtn" class="secondary-btn" data-i18n="notifyButton">Activer</button>
+    </section>
+  </main>
+  <nav class="bottom-nav" aria-label="Navigation">
+    <a class="nav-item active" href="#"><span>⌂</span><small data-i18n="navHome">Accueil</small></a>
+    <a class="nav-item" href="#feed"><span>♡</span><small data-i18n="navExplore">Explorer</small></a>
+    <a class="nav-item publish-nav" href="#publish"><span>＋</span><small data-i18n="navPublish">Publier</small></a>
+    <a class="nav-item" href="#publish"><span>☆</span><small data-i18n="navSaved">Favoris</small></a>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
