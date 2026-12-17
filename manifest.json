@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "INSPIRATION — Motivation quotidienne",
+  "short_name": "INSPIRATION",
+  "description": "Une communauté positive en wolof, français et anglais.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#101d3b",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
