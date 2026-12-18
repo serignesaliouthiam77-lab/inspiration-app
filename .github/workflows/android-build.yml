@@ -3,10 +3,8 @@ name: Build INSPIRATION for Android
 on:
   workflow_dispatch:
   push:
-    paths:
-      - "package.json"
-      - "capacitor.config.json"
-      - ".github/workflows/android-build.yml"
+    branches:
+      - main
 
 jobs:
   build:
@@ -19,7 +17,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
 
       - name: Install dependencies
         run: npm install
