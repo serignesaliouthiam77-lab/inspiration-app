@@ -1,0 +1,13 @@
+{
+  "appId": "com.inspiration.motivation",
+  "appName": "INSPIRATION",
+  "webDir": "www",
+  "server": {
+    "url": "https://serignesaliouthiam77-lab.github.io/inspiration-app/",
+    "cleartext": false,
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
